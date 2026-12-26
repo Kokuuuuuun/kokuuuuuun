@@ -197,16 +197,9 @@ const joel = {
   <img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used commit languages" />
 </picture>
 
-<br /><br />
-
-<!-- Resumen 3D estático generado por .github/workflows/profile-3d.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/night.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/day.svg" />
-  <img width="97%" src="./profile-3d-contrib/night.svg" alt="3D GitHub contribution calendar" />
-</picture>
-
 </div>
+
+<br />
 
 <details>
   <summary><b>More analytics</b> — profile details, productive hours, 30/90/365d chart &amp; snake</summary>
@@ -261,7 +254,6 @@ const joel = {
 </div>
 
 </details>
-
 ---
 
 ### Contact
