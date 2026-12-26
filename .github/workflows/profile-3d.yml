@@ -3,7 +3,7 @@ name: GitHub-Profile-3D-Contrib
 on:
   schedule:
     # 03:00 AM hora RD (UTC-4) == 07:00 UTC
-    - cron: "0 7 * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
 
 permissions:
