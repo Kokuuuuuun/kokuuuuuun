@@ -21,7 +21,7 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: -4
-          THEME: all
+          THEME: "" # vacío = genera todos los temas (incluidos github y github_dark)
           AUTO_PUSH: false
 
       - name: Commit & push cards
