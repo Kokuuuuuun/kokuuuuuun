@@ -201,9 +201,9 @@ const joel = {
 
 <!-- Resumen 3D estático generado por .github/workflows/profile-3d.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-  <img width="97%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D GitHub contribution calendar" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/night.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/day.svg" />
+  <img width="97%" src="./profile-3d-contrib/night.svg" alt="3D GitHub contribution calendar" />
 </picture>
 
 </div>
