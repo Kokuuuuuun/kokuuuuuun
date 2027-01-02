@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "bbfb0a0fc8045a17fb463815b8a136bb56010dc966cefc0486eadd6dcd9f58cf",
+  "publicDataPolicy": "daily-aggregates-only-v1",
+  "generatedAt": "2027-01-02T14:14:51.654Z",
+  "source": "github",
+  "username": "Kokuuuuuun",
+  "sourceCommit": "53f4edb14cb7eaf7841276a36adc79c77a7c1b11",
+  "workflowRun": "53309030826",
+  "calendarDays": 365,
+  "rangeStart": "2026-01-03",
+  "rangeEnd": "2027-01-02",
+  "currentDayPartial": true,
+  "ranges": {
+    "30": {
+      "total": 160,
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-02"
+    },
+    "90": {
+      "total": 537,
+      "startDate": "2026-10-05",
+      "endDate": "2027-01-02"
+    },
+    "365": {
+      "total": 1429,
+      "startDate": "2026-01-03",
+      "endDate": "2027-01-02"
+    }
+  },
+  "assets": {
+    "index.html": {
+      "bytes": 42497,
+      "sha256": "65a32d164288393efe5384c2581233bdf0e1e896c66a37c0d1c038f51f989be2"
+    },
+    "activity-30d.svg": {
+      "bytes": 6073,
+      "sha256": "3be805215936ed6b3f2b0af8cf3c1f437adc399836a2001a4cf05ad3cc573db3"
+    },
+    "activity-90d.svg": {
+      "bytes": 11778,
+      "sha256": "113e3eb0d3521e667bf4bfe1d5ae6a2b63f98a4171e6ec525211fa8d4b876034"
+    },
+    "activity-365d.svg": {
+      "bytes": 30967,
+      "sha256": "c1a1c83cb1f3ebccbc58ceb5892e0b2cce6cba41e0255821f30980fcb49bcc69"
+    }
+  }
+}
